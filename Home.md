@@ -1,3 +1,5 @@
 Welcome to the tomato wiki!
-:ok_woman:
+
+:beer: :ok_woman:
+
 ＼アッカリ〜ン／＼キュピーン／⊂(・∀・)⊃＼やっT／＼はっP／
